@@ -1,3 +1,6 @@
 const a=12;   
 let name='badal';
 let age=21;
+function m1(){
+    console.log(`hiii`);
+}
