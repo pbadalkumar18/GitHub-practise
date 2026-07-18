@@ -4,3 +4,6 @@ let age=21;
 function m1(){
     console.log(`hiii`);
 }
+function say(){
+    console.log(`hii i am ${name}`);
+}
