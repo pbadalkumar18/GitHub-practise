@@ -10,3 +10,6 @@ function say(){
 function newFeature(){
     console.log(`hii new feature added`);
 }
+function newFeature2(){
+    console.log(`new Feature -B added`);
+}
