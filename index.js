@@ -7,3 +7,6 @@ function m1(){
 function say(){
     console.log(`hii i am ${name}`);
 }
+function newFeature(){
+    console.log(`hii new feature added`);
+}
